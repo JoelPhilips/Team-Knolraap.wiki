@@ -1,6 +1,7 @@
 Nadat we individueel 20 mogelijke en onmogelijke problematische overgangen in het leven van een student hebben bedacht, hebben we een shortlist gemaakt. De gekozen uitdaging is _"lege portemonnee, veel geld"_.
 
 **De geprioriteerde lijst van vragen aan de doelgroep**
+
 Nadat we individueel 20 vragen voor de doelgroep hebben bedacht, hebben we een shortlist gemaakt met geprioriteerde lijst van vragen:
 
 1. Wat is het eerste wat je koopt als je geld in gestort?
