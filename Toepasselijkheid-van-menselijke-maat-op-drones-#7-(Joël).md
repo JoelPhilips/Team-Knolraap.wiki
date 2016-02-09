@@ -1,4 +1,4 @@
-**Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison) -elke student ten minste vijf**
+**Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison).**
 
 1.	Geen afleiding
 2.	Sneller werken
@@ -9,7 +9,7 @@
 7.	Voorspellen
 
 
-**Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.**
+**Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones.**
 
 1.	Kan opdrachten uitvoeren
 2.	Geluid herkennen
