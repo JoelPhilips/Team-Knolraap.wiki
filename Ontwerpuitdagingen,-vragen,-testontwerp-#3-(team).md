@@ -4,7 +4,7 @@ Nadat we individueel 20 mogelijke en onmogelijke problematische overgangen in he
 
 Nadat we individueel 20 vragen voor de doelgroep hebben bedacht, hebben we een shortlist gemaakt met geprioriteerde lijst van vragen:
 
-1. Wat is het eerste wat je koopt als je geld in gestort?
+1. Wat is het eerste wat je koopt als je geld is gestort?
 2. Wat voor soorten inkomsten heb je?
 3. Hoeveel geld verdien je per maand, en is dat voor jou genoeg?
 4. Waar geef je het liefst je geld aan uit?
