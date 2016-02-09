@@ -25,11 +25,12 @@
 Lege portemonnee, veel geld
 
 **Vragen aan de doelgroep**
-1.	Waar geef jij het meeste geld aan uit?
-2.	Op welke manier houd jij je inkomsten en uitgaven bij?
-3.	Op welke manier besluit jij iets te kopen of juist niet?
-4.	Hoe ziet jou uitgaven eruit?
-5.	Wat is de prioriteit van jouw uitgaves? 
+
+1. Waar geef jij het meeste geld aan uit?
+2. Op welke manier houd jij je inkomsten en uitgaven bij?
+3. Op welke manier besluit jij iets te kopen of juist niet?
+4. Hoe ziet jou uitgaven eruit?
+5. Wat is de prioriteit van jouw uitgaves? 
 6.	Hoeveel geld geef je gemiddeld uit per week, per maand?
 7.	Hoe ziet jouw gewenste situatie eruit?
 8.	Wat zou je willen veranderen aan je inkomsten en uitgaven?
