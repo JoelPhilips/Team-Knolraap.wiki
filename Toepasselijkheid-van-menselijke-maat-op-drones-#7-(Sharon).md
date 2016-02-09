@@ -18,3 +18,5 @@ De volgende aspecten heb ik individueel bijgedragen aan het team:
 3. Horen
 4. Interactie
 5. Zien
+
+
