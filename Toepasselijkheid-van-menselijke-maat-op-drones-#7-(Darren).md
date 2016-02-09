@@ -1,0 +1,17 @@
+**Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison)**
+
+1. Emoties
+2. Lichaamsuitdrukking
+3. Onpersoonlijkheid
+4. Mensen vernieuwen
+5. Kunnen snel schakelen en dingen aanpassen of tussendoor doen
+6. Doordenken/doorvragen/in gesprek gaan
+7. Begrijpen
+
+**Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.**
+
+1. Voelt
+2. Waarschuwingen
+3. Inschatten
+4. Beslissingen nemen
+5. Interactie
