@@ -1,4 +1,4 @@
-## Onderstaande onderdelen heb ik zelf ingebracht bij het team
+### Onderstaande onderdelen heb ik zelf ingebracht bij het team
 
 **Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison)**
 
