@@ -20,3 +20,6 @@ De volgende aspecten heb ik individueel bijgedragen aan het team:
 5. Zien
 
 
+**Het verschil tussen perceptie en gewaarwording**
+
+Perceptie is een beeldvorming, het is zoals iemand iets ervaart en beoordeelt. Gewaarwording is het moment waarop je iets beleeft of waarneemt.
