@@ -1,6 +1,6 @@
 **Ontwerp flows voor je testcase; een stappenplan met beslissingsmomenten waardoor je waarnemingen kunt doen, waarmee je je concept kunt verfijnen.**
 
-1.	(Nep) geld verdelen en bekijken aan welke situaties zij het meeste uitgeven
+1. (Nep) geld verdelen en bekijken aan welke situaties zij het meeste uitgeven
 * Situaties en producten voorleggen
 * Het (nep) geld geven
 * De verdeling laten bepalen door de doelgroep
