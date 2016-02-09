@@ -1,1 +1,3 @@
-Welcome to the Team-Knolraap wiki!
+Welkom bij **Team Knolraap**.
+
+
