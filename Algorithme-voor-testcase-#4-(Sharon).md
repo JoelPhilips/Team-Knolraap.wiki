@@ -1,6 +1,7 @@
 **Ontwerp flows voor je testcase; een stappenplan met beslissingsmomenten waardoor je waarnemingen kunt doen, waarmee je je concept kunt verfijnen.**
 
 1. (Nep) geld verdelen en bekijken aan welke situaties zij het meeste uitgeven
+
 * Situaties en producten voorleggen
 * Het (nep) geld geven
 * De verdeling laten bepalen door de doelgroep
@@ -9,6 +10,7 @@
 
 
 2. Door middel van een storyboard de ideale situatie schetsen
+
 * Een storyboard ontwerpen
 * Het storyboard invullen zonder rekening te houden met de huidige situatie
 * Onderverdeeld in begin, midden en einde van de maand
