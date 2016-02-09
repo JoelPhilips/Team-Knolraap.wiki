@@ -1,9 +1,9 @@
 **Verschillende flows:**
 
 1.	Studenten verschillende producten laten zien en aangeven hoe belangrijk het voor je is of juist niet
- 
+- Verschillende producten uitzoeken (noodzakelijke, luxe producten etc.)
+-  
 2.	Studenten nepgeld laten verdelen over verschillende categorieën van belangrijk naar minst belangrijk
-        
 - piemelpoep
          
         
