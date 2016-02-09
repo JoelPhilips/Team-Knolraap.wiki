@@ -1,3 +1,3 @@
 Welkom bij **Team Knolraap**.
-![](http://imgur.com/ZI1bSMS)
+![](http://i.imgur.com/ZI1bSMS.png)
 
