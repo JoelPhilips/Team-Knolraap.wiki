@@ -18,5 +18,7 @@
 5.	Reageren
 
 **Reflecteer op het verschil tussen perceptie en gewaarwording.**
+
 _Perceptie_: Hoe iets of iemand iets beleeft en/of waarneemt.
+
 _Gewaarwording_: Moment waarop iets of iemand iets beleeft en/of waarneemt.
