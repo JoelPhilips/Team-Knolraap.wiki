@@ -8,7 +8,7 @@
 6. Doordenken/doorvragen/in gesprek gaan
 7. Begrijpen
 
-**Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.**
+**Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones.**
 
 1. Voelt
 2. Waarschuwingen
