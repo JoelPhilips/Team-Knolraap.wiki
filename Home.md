@@ -1,3 +1,3 @@
 Welkom bij **Team Knolraap**.
-![](http://foodbrigade.nl/wp-content/uploads/2014/05/Picanha1.jpg)
+![](https://kookrecepten.files.wordpress.com/2012/02/meirapen43.jpg?w=195&h=150)
 
