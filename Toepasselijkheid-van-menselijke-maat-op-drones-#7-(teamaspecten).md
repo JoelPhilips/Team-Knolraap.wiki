@@ -51,8 +51,8 @@
 13.	Oplossen
 14.	Horen
 15.	Zien
-16.	Voelt 
-17.	Waarschuwingen
+16.	Waarschuwingen 
+17.	Voelt
 18.	Inschatten
 19.	Beslissingen nemen
 20.	 Interactie 
