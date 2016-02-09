@@ -17,3 +17,8 @@
 3. Inschatten
 4. Beslissingen nemen
 5. Interactie
+
+
+**Verschil tussen perceptie en gewaarwording:**
+
+Perceptie is het in de context plaatsen van waarnemingen, terwijl gewaarwording alleen de op zichzelf staande waarnemingen registreert. Met perceptie geef je dus waarde aan hetgeen wat je waarneemt.
