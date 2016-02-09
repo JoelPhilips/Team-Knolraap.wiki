@@ -15,8 +15,8 @@
 13.	Boos > Blij
 14.	Outfit uitkiezen > Aangekleed
 15.	Stil > Muziek
-16.	Studeren > Slagen
+16.	Werken > Geld verdienen
 17.	Boodschappen doen > Avondeten
 18.	Weinig geld hebben > Veel geld hebben
 19.	Verouderd > Actueel
-20. Langzaam > Snel
+20.     Langzaam > Snel
