@@ -1,5 +1,4 @@
 **Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison) -elke student ten minste vijf**
-
 1.	Geen afleiding
 2.	Sneller werken
 3.	Foutloos werken
@@ -34,7 +33,6 @@
 
 
 **Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.**
-
 1.	Kan opdrachten uitvoeren
 2.	Geluid herkennen
 3.	Communiceren
@@ -58,7 +56,6 @@
 
 
 **Welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?**
-
 1.	Voorkeuren maken, omdat hij kan op dit moment wel beslissingen maken maar nog geen voorkeuren bepalen.
 2.	Verschil herkennen, omdat hij niet kan bepalen wanneer hij moet stoppen. Bijvoorbeeld op een tafel, hij ziet niet wanneer de tafel op houdt. 
 3.	Inspelen op onverwachte situaties, omdat hij niet kan reageren als er iets onverwachts gebeurt. 
