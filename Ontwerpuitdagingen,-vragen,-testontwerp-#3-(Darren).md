@@ -48,3 +48,13 @@ Lege portemonnee - volle portemonnee
 19.	Zijn er dagen waarop je niets uitgeeft?
 20.	Besteed je meer geld als je alleen bent of als je samen met anderen bent?
 
+
+**Flow:**
+
+1.	Customer Journey met de maandverdeling
+2.	Een moodboard maken van favoriete dingen om je geld aan uit te geven. 
+3.	Toekomstbeeld schetsen op financieel gebied.
+4.	Geef al je spontane inkopen in beeld.
+5.	Nepgeld verdelen over prioriteit.
+
+
