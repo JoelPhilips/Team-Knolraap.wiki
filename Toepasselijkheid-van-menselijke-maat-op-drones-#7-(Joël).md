@@ -16,3 +16,5 @@
 3.	Communiceren
 4.	Ziet obstakels
 5.	Reageren
+
+**Reflecteer op het verschil tussen perceptie en gewaarwording.**
