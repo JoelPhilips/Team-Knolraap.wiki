@@ -21,12 +21,12 @@
 * De fantasie van de doelgroep gebruiken
 * Erachter komen hoe hun uitgaven er in de toekomst uit zien
 
-4.	Moodboard laten maken waar zij maandelijks geld aan uitgeven
-- Vooraf de goede tijdschriften/beelden verzamelen
-- De doelgroep zijn gang laten gaan en studeren waar nodig is
-- De moodboards nabespreken en doorvragen waar dat nodig is
+4. Moodboard laten maken waar zij maandelijks geld aan uitgeven
+* Vooraf de goede tijdschriften/beelden verzamelen
+* De doelgroep zijn gang laten gaan en studeren waar nodig is
+* De moodboards nabespreken en doorvragen waar dat nodig is
 
-5.	Situaties voorleggen en erachter komen hoe zij in bepaalde situaties zouden handelen met geld
-- Situaties bedenken waarin zij zich kunnen verplaatsen
-- Observeren naar lichaamsuitdrukkingen
-- Doorvragen waarom en waardes ontdekken.
+5.Situaties voorleggen en erachter komen hoe zij in bepaalde situaties zouden handelen met geld
+* Situaties bedenken waarin zij zich kunnen verplaatsen
+* Observeren naar lichaamsuitdrukkingen
+* Doorvragen waarom en waardes ontdekken.
