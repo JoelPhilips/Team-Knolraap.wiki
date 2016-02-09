@@ -33,6 +33,7 @@
 31.	Kan geen voorkeur geven
 
 
+
 **Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.**
 
 1.	Kan opdrachten uitvoeren
@@ -55,6 +56,7 @@
 18.	Inschatten
 19.	Beslissingen nemen
 20.	 Interactie 
+
 
 
 **Welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?**
