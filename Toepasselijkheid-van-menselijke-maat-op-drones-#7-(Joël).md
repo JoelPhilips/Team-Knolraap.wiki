@@ -8,6 +8,7 @@
 6.	Onthouden
 7.	Voorspellen
 
+
 **Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.**
 
 1.	Kan opdrachten uitvoeren
