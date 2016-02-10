@@ -1,10 +1,12 @@
 **Wat kan hij zoal?**
 **Wat voor zintuigen?**
+
 Voelen
 Zien
 Horen
 
 **Welke actuatoren?**
+
 Geluid 
 Richting bepalen
 Voortbewegen
@@ -12,6 +14,7 @@ Licht geven
 Communiceren
 
 **Hoe kan ik programmeren?**
+
 Door barcodes van de Microbric te scannen of via het programma Edison EdWare.
 
 
