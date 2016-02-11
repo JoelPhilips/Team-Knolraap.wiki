@@ -16,9 +16,10 @@ Overzichtelijk
 Zo zie ik wat grote belangrijke uitgaven zijn en wat de kleine minder beduidende zijn
 
 4.	Gelduitgaven laten tekenen in een storyboard.
-Hierin tekenen studenten in een overzichtelijk en chronologische manier hun uitgave gedurende een periode
-* Duidelijk vertellen aan de studenten wat er van hun verwacht wordt in deze opdracht
-* Een overzicht aan resultaten en visuals rolt hieruit naar voren
+Hierin tekenen studenten in een overzichtelijk en chronologische manier hun uitgave gedurende een periode Duidelijk vertellen aan de studenten wat er van hun verwacht wordt in deze opdracht
+Een overzicht aan resultaten en visuals rolt hieruit naar voren
 
 5.	Studenten observeren op hun uitgaven online door hun deze te laten uitprinten.
-Overzicht binnen het patroon van uitgeven
+Overzicht binnen het patroon van uitgeven komt goed naar voren
+Bij deze manier van observeren komt er veel informatie vrij over de studenten
+Deze methode is heel exact maar wel een overload aan info
