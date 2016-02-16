@@ -4,9 +4,8 @@
 
 **Identificeer en beschrijf een aanname die je doet:**
 
-Een aanname die ik doe is over de stroomdiagram is dat de de spaarpot niet open gaat als je je geld voor iets overbodigs wilt uitgeven, hierdoor wordt er geld bespaard en het houdt de student geld over aan het eind van de maand.
+Een aanname die ik doe is over de stroomdiagram is dat de de spaarpot niet open gaat als je je geld voor iets overbodigs wilt uitgeven, hierdoor wordt er geld bespaard en het houdt de student geld over aan het eind van de maand. Maar is de student wel eerlijk? et kan zo zijn dat de student zegt dat hij bijvoorbeeld boodschappen gaat doen en vervolgens van het geld gaat stappen.
 
 **Bedenk een testopstelling om je aanname te falcifiëren; te bewijzen dat je ongelijk hebt**
  
-Het kan zo zijn dat de student zegt dat hij bijvoorbeeld boodschappen gaat doen en vervolgens van het geld gaat stappen. 
-Dit is misschien op te lossen door enkele producten van de boodschappen te scannen om te bewijzen dat er echt boodschappen zijn gedaan, anders krijgt de student bijvoorbeeld een schok of gaat de pot niet meer open.
+Dit kan bijvoorbeeld getest worden door gebruik te maken van een leugendetector die een schok geeft als je liegt, zo kan ik zien wat meer waarde heeft iets overbodigs kopen of pijn?
