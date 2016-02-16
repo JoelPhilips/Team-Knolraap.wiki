@@ -5,7 +5,7 @@
 
 **Identificeer en beschrijf een aanname die je doet:**
 
-Een aanname die ik met deze stroomdiagram heb, is dat studenten op deze manier aankopen zullen laten, om aan het einde meer geld over te houden of het beter te verdelen over een maand. De pinpas krijgt invloed op het koopgedrag van de student. 
+Een aanname die ik met deze stroomdiagram heb ontdekt, is dat studenten op deze manier aankopen zullen laten, om aan het einde meer geld over te houden of het beter te verdelen over een maand. De pinpas krijgt invloed op het koopgedrag van de student. 
 
 **Bedenk een testopstelling om je aanname te falcifiëren; te bewijzen dat je ongelijk hebt**
 
