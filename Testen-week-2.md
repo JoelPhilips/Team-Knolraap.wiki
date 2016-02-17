@@ -5,7 +5,7 @@ Wij hebben twee testen uitgevoerd. De eerste test was een manier testen om de im
 ![](https://scontent-ams2-1.xx.fbcdn.net/hphotos-xpt1/v/t1.0-9/12744475_10153795467876839_5792070416417157318_n.jpg?oh=2b9040542870e6bd456d9cc860235cab&oe=576A90DA)
 
 
-Bij de tweede test wilde we erachter komen of zij verantwoording nemen en voor safe gaan of dat zij bereid zijn om het bedrag te delen. De "kansverdeling" van de doelgroep ontdekken. 
+Bij de tweede test wilde we erachter komen of zij verantwoording nemen en voor safe gaan of dat zij bereid zijn om het bedrag te delen. De "kansverdeling" van de doelgroep ontdekken.  Vele ondervraagde gingen voor "zelf houden".
 
 ![](https://scontent-ams2-1.xx.fbcdn.net/hphotos-xlp1/v/t1.0-9/12744188_10207342830442980_3388927389649839059_n.jpg?oh=cc5868f24ce6f06d20a8fbdda38185a8&oe=572FDB5A)
 
