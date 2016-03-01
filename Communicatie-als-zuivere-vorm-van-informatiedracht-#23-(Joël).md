@@ -4,7 +4,7 @@ Met het verzenden en ontvangen van signalen naar elkaar toe wordt communicatie b
 
 
 
-**Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding? **
+**Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?**
 
 Het zender-ontvanger model is dat een zender een boodschap verstuurd naar een ontvanger(s) door middel van een medium.
 Het signaal-ruis verhouding geef de kwaliteit van een signaal weer waarbij een ruis aanwezig is. 
