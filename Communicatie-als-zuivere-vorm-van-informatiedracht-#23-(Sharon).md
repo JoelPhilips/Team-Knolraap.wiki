@@ -14,4 +14,4 @@ De beperking van de communicatie is een overeenkomst van de verschillende soorte
 
 **Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA.**
 
-De semantic gap is van toepassing wanneer twee personen hetzelfde bericht op verschillende wijze interpreteren. Wanneer dit van gebruikt binnen de communicatie, dan zal er een miscommunicatie ontstaan tussen wat de zender bedoelt en de ontvanger denkt dat de zender bedoelt. Deze ruis kan ook van toepassing zijn wanneer er gebruik gemaakt wordt van beeld of audio. De menselijke sensoren nemen dit wel waar, maar ook hier kan een verschil ontstaan met wat er gecommuniceerd wordt.
+De semantic gap is van toepassing wanneer twee personen hetzelfde bericht op verschillende wijze interpreteren. Wanneer dit van gebeurt binnen de communicatie, dan zal er een miscommunicatie ontstaan tussen wat de zender bedoelt en de ontvanger denkt dat de zender bedoelt. Deze ruis kan ook voorkomen bij beeld of audio. De menselijke sensoren nemen dit wel waar, maar hier kan een verschil ontstaan met wat er gecommuniceerd wordt.
