@@ -1,4 +1,4 @@
-****1a. Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? ****
+**1a. Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? **
 Wanneer er kennis is van de menselijke communicatie kunnen er inzichten worden verkregen binnen ontwerpbeslissingen om het niveau van de manier van communiceren zo hoog mogelijk te houden.
 
 **1b. Welke vakgebieden houden zich bezig met communicatie?**
