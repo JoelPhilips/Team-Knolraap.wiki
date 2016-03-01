@@ -21,4 +21,6 @@ Ruis is een verzamelnaam voor storingen binnen de communicatie. Zo wordt er onde
 
 Sensory Gap: Het verschil tussen een object in de wereld en een beschrijving van dat object
 Semantic Gap: Dat verschillende ontvangers een boodschap op een andere manier kunnen interpreteren (perceptie).
+
+
 Zo zie je dat bijvoorbeeld terug in filmpjes op mediakanalen als Facebook. Zo zijn er bijvoorbeeld pestfilmpjes waarbij er iemand in elkaar word geslagen, mensen reageren er verschillend op. Of de jongen die de ander in elkaar slaat is de pestkop of de jongen die in elkaar geslagen wordt. Iedereen interpreteert dit op een andere manier.
